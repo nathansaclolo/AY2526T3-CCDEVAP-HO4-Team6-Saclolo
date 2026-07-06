@@ -1,0 +1,24 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+h1{
+    font-weight:bold;
+    color:#1f2937;
+}
+
+h4{
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+canvas{
+    width:100% !important;
+    height:320px !important;
+}
